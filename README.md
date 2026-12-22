@@ -62,3 +62,4 @@ Save your own init patch before you audition anything, and set the Poly-Mod dept
 Arturia, Sequential, Prophet-5 and Synth Sq 80 V are trademarks of their respective owners. This page is an independent user account and is not affiliated with or endorsed by Arturia. Behavior described reflects personal use on Windows 10 and 11.
 
 <!-- m:ae32d9dffa -->
+
